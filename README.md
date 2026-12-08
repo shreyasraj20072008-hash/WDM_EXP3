@@ -312,7 +312,7 @@ visualize_patterns_line(party_wear_result, "Party Wear")
 
 ```
 ### Output:
-![alt text](image.png)
+<img width="635" height="458" alt="image" src="https://github.com/user-attachments/assets/600698da-2aa7-414a-964d-ba9314f1962c" />
 
 ### Visualization:
 ```python
@@ -341,11 +341,11 @@ visualize_patterns_line(bottom_wear_result, 'Bottom Wear')
 visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
+<img width="705" height="421" alt="image" src="https://github.com/user-attachments/assets/8d3dad3c-137a-400c-a675-61e34c23123a" />
+<img width="705" height="417" alt="image" src="https://github.com/user-attachments/assets/692a20a0-ab0f-4550-8ecd-a7943c616ed7" />
+<img width="702" height="417" alt="image" src="https://github.com/user-attachments/assets/be35043c-85d2-432f-941e-9482477636a5" />
+<img width="700" height="425" alt="image" src="https://github.com/user-attachments/assets/5220f9db-af0a-4f27-a600-dbd858493c3a" />
+<img width="700" height="425" alt="image" src="https://github.com/user-attachments/assets/c1ecdea2-dc67-4b10-b27c-97a2d88dbb6a" />
 
 ### Result:
 Thus, the GSP Algorithm In Python was successfully implemented.
